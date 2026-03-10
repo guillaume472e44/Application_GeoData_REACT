@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blue_Europe: #00309a;
+
+  --animate-float: float 300s ease-in-out infinite;
+  @keyframes float {
+    50% {
+      transform: rotateZ(360deg);
+    }
+  }
+}
+
+@layer utilities {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@custom-variant hover (&:hover);
